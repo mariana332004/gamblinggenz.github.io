@@ -1,0 +1,36 @@
+tw-story {
+    background-color: #c1f5c1;
+  font-family: "Gideon Roman", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+tw-hook {
+    font-size: 50px;
+    text-align: center;
+    color: #b6b600;
+    border-style: dotted;
+    border-radius: 4px;
+    border-color: rgb(242, 234, 7);
+    border-width: 5px;
+    
+}
+
+tw-passage{
+    font-size: 34px;
+    color: black;
+    border-style: double;
+    border-color:#00c721;
+    border-width: 20px;
+    border-radius: 5px;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+
+}
+tw-expression {
+    align-content: flex-start;
+}
+
